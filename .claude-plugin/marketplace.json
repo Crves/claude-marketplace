@@ -1,0 +1,21 @@
+{
+  "name": "claude-marketplace",
+  "owner": {
+    "name": "Crves"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by Crves",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "command-translator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Crves/claude-chinese-command.git"
+      },
+      "description": "将 Bash 命令翻译为中文解释，按风险等级（高/中/低）分类展示",
+      "version": "1.0.0"
+    }
+  ]
+}
